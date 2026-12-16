@@ -1,16 +1,18 @@
 package BinarySearch;
-/*
+
+/***************ProblemStatement***********************
 Find the minimum element.
 Example
 [4,5,6,7,0,1,2]
 Output = 0
- */
+ ******************************************************/
 
 /****************Logic**************
  * 4,5,6,7,0,1,2]
  * mid = 7
  * 7 > 2
  * Minimum on right side
+ * O(log n)
  ************************************/
 public class FindMinimumInRotatedSortedArray {
 
